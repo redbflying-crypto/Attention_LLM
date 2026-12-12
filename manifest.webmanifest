@@ -1,0 +1,18 @@
+{
+  "name": "Paying Attention",
+  "short_name": "Attention",
+  "description": "A seven-level interactive course on attention, from Seq2Seq to Transformers and BERT, by Prof Dong-Hai.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1F3864",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
